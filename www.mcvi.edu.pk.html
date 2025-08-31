@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madina Computer and Vocational Institute - Topsin, Swat</title>
+    <!-- Tailwind CSS CDN for modern, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font for clean, professional typography -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Custom CSS to apply the Inter font globally and define a color palette */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+
+        /* Smooth scroll for navigation links */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Basic table styling for readability on all devices */
+        .course-table th, .course-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .course-table th {
+            font-weight: 600;
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body class="bg-blue-50 text-gray-800">
+    <!-- Header with logo, academy name, and navigation links -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 text-2xl font-bold text-gray-900">
+                <!-- Use a placeholder for the logo -->
+                <img src="https://placehold.co/40x40/4f46e5/ffffff?text=MCVI" alt="MCVI Logo" class="rounded-lg">
+                <span>MCVI</span>
+            </div>
+            <!-- Navigation links with smooth scrolling -->
+            <div class="flex flex-wrap justify-center mt-4 md:mt-0 space-x-4 md:space-x-8 text-sm md:text-base font-medium">
+                <a href="#welcome" class="hover:text-indigo-600 transition-colors">Home</a>
+                <a href="#principal-message" class="hover:text-indigo-600 transition-colors">Principal's Message</a>
+                <a href="#teachers" class="hover:text-indigo-600 transition-colors">Our Teachers</a>
+                <a href="#courses" class="hover:text-indigo-600 transition-colors">Courses</a>
+                <a href="#fee-structure" class="hover:text-indigo-600 transition-colors">Fee Structure</a>
+                <a href="#contact" class="hover:text-indigo-600 transition-colors">Contact</a>
+                <a href="#admission-form" class="hover:text-indigo-600 transition-colors">Apply Now</a>
+                <a href="#student-dashboard" class="hover:text-indigo-600 transition-colors">Student Dashboard</a>
+                <a href="#cit-students" class="hover:text-indigo-600 transition-colors">CIT Students</a>
+                <a href="#dit-students" class="hover:text-indigo-600 transition-colors">DIT Students</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto p-4 sm:p-8 bg-white rounded-xl shadow-md my-8">
+
+        <!-- Welcome/Hero Section -->
+        <section id="welcome" class="text-center py-20 bg-white rounded-xl shadow-md my-8">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                Welcome to Madina Computer and Vocational Institute
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600">
+                Empowering the Youth of Topsin, Swat
+            </p>
+            <!-- New button to navigate to the student dashboard -->
+            <div class="mt-8">
+                <a href="#student-dashboard" class="inline-flex justify-center rounded-md border border-transparent bg-indigo-600 py-3 px-6 text-base font-medium text-white shadow-sm hover:bg-indigo-700 transition-colors">
+                    Go to Student Dashboard
+                </a>
+            </div>
+        </section>
+
+        <!-- Principal's Message Section -->
+        <section id="principal-message" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Principal's Message</h2>
+            <div class="prose max-w-none text-gray-700 leading-relaxed">
+                <p><strong>A Warm Welcome from Principal Suliman Khan</strong></p>
+                <p>On behalf of the faculty and staff, I extend a heartfelt welcome to all new and returning students of the Madina Computer and Vocational Institute. It is my honor to serve as the Principal of an institution dedicated to empowering the youth of Topsin, Swat, with the skills they need to build a bright and prosperous future.</p>
+                <p>In today's fast-paced world, technical and digital literacy are no longer just an advantage—they are a necessity. Our mission at Madina Computer and Vocational Institute is to bridge the gap between traditional education and the demands of the modern job market. We believe that by equipping you with practical, hands-on skills in fields like Information Technology, Graphic Designing, Digital Marketing, and Freelancing, we are not just providing a certificate; we are unlocking a world of opportunities.</p>
+                <p>Our team of dedicated and experienced instructors is committed to providing a learning environment that is not only intellectually stimulating but also supportive and nurturing. We aim to help you realize your full potential, whether you aspire to become a skilled professional, a successful freelancer, or an entrepreneur who contributes to our local economy.</p>
+                <p>Beyond our vocational courses, our academic tuition services for students from Class 6th to 10th are designed to build a strong educational foundation. We are here to guide our young students toward academic excellence, instilling in them the discipline and confidence needed for future success.</p>
+                <p>I encourage you to make the most of your time with us. Engage with your instructors, collaborate with your peers, and embrace every opportunity to learn and grow. The skills you acquire here will be the tools you use to shape your destiny.</p>
+                <p>With best wishes,</p>
+                <p><strong>Suliman Khan</strong><br>
+                Principal<br>
+                Madina Computer and Vocational Institute<br>
+                Topsin, Swat</p>
+            </div>
+        </section>
+
+        <!-- Our Teachers Section -->
+        <section id="teachers" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Our Teachers</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Teacher Card: Suliman Khan -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200 text-center">
+                    <img src="https://placehold.co/150x150/4f46e5/ffffff?text=SK" alt="Suliman Khan" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-gray-900">Suliman Khan</h3>
+                    <p class="text-indigo-600 mb-2">Principal, Freelancing & Mathematics Instructor</p>
+                    <p class="text-sm text-gray-600">
+                        Mr. Khan is a visionary leader with a passion for empowering students. He specializes in Freelancing and Mathematics, guiding students to not only master technical skills but also build successful, independent careers.
+                    </p>
+                </div>
+
+                <!-- Teacher Card: Noorzali Khan -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200 text-center">
+                    <img src="https://placehold.co/150x150/4f46e5/ffffff?text=NK" alt="Noorzali Khan" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-gray-900">Noorzali Khan</h3>
+                    <p class="text-indigo-600 mb-2">English Instructor</p>
+                    <p class="text-sm text-gray-600">
+                        Mr. Khan is an expert in language and communication. His Spoken English classes focus on practical conversation and fluency, helping students confidently communicate in professional and everyday settings.
+                    </p>
+                </div>
+
+                <!-- Teacher Card: M Shahid Khan -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200 text-center">
+                    <img src="https://placehold.co/150x150/4f46e5/ffffff?text=MSK" alt="M Shahid Khan" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-gray-900">M Shahid Khan</h3>
+                    <p class="text-indigo-600 mb-2">Biochemist</p>
+                    <p class="text-sm text-gray-600">
+                        Mr. Khan brings a scientific approach to our curriculum. With a background in Biochemistry, he provides an in-depth understanding of scientific principles, particularly for our tuition students.
+                    </p>
+                </div>
+
+                <!-- Teacher Card: Shahid Hussain -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200 text-center">
+                    <img src="https://placehold.co/150x150/4f46e5/ffffff?text=SH" alt="Shahid Hussain" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-gray-900">Shahid Hussain</h3>
+                    <p class="text-indigo-600 mb-2">Graphic Designer</p>
+                    <p class="text-sm text-gray-600">
+                        Mr. Hussain is our creative force. As a skilled Graphic Designer, he teaches the art of visual communication, helping students master industry-standard software and unleash their creativity.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Student Dashboard Section -->
+        <section id="student-dashboard" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Student Dashboard</h2>
+            <div id="dashboard-content" class="text-center">
+                <!-- This will show a loading message, a login form, or the dashboard content -->
+            </div>
+        </section>
+
+        <!-- Our CIT Students Section -->
+        <section id="cit-students" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Our CIT Students</h2>
+            <p class="text-lg text-gray-600 mb-6">
+                Meet some of the dedicated students currently enrolled in our Certificate in Information Technology (CIT) course.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-center">
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">1. Wahid Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">2. Zahid Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">3. Arsalan Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">4. Jawad Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">5. Aftab Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">6. Shahzaib Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">7. Najib Ullah</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">8. Zahid Khan 2</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">9. Farad Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">10. Sohail Khan</li>
+            </ul>
+        </section>
+
+        <!-- Our DIT Students Section (NEW) -->
+        <section id="dit-students" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Our DIT Students</h2>
+            <p class="text-lg text-gray-600 mb-6">
+                Meet some of the dedicated students currently enrolled in our Diploma in Information Technology (DIT) course.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-center">
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">1. Shamsher Khan</li>
+                <li class="bg-gray-50 p-4 rounded-lg shadow-inner font-medium text-gray-800">2. Hayat Khan</li>
+            </ul>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Our Courses</h2>
+            <p class="mb-8 text-gray-600">We proudly provide the following courses to help you build your future.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Course Card: DIT -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">1. DIT (Diploma in Information Technology)</h3>
+                    <p class="text-sm text-gray-500 mb-4">A comprehensive diploma program for a broad IT foundation.</p>
+                    <p class="text-gray-700 mb-4">This is a comprehensive diploma-level program that provides a broad foundation in various aspects of IT. It's often a one-year course and is suitable for those looking to build a career in the IT industry.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Introduction to IT</li>
+                        <li>MS Office Suite</li>
+                        <li>Operating Systems</li>
+                        <li>Computer Networks</li>
+                        <li>Introduction to Programming</li>
+                        <li>Database Systems</li>
+                        <li>Web Development Essentials</li>
+                        <li>Graphics and Multimedia</li>
+                    </ul>
+                </div>
+                <!-- Course Card: CIT -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">2. CIT (Certificate in Information Technology)</h3>
+                    <p class="text-sm text-gray-500 mb-4">A shorter, focused course for fundamental IT skills.</p>
+                    <p class="text-gray-700 mb-4">This is typically a shorter, more focused course than a DIT. It provides fundamental IT skills and is often geared towards individuals who want to gain basic computer literacy or specialize in a specific area.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Computer Fundamentals</li>
+                        <li>Operating Systems</li>
+                        <li>MS Office</li>
+                        <li>Internet and Email</li>
+                        <li>Introduction to Web Design</li>
+                    </ul>
+                </div>
+                <!-- Course Card: AUTOCAD -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">3. AUTOCAD</h3>
+                    <p class="text-sm text-gray-500 mb-4">For computer-aided design and drafting.</p>
+                    <p class="text-gray-700 mb-4">This course is for individuals in technical fields like architecture, engineering, and construction. It focuses on using the AutoCAD software for computer-aided design and drafting.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Introduction to AutoCAD</li>
+                        <li>2D Drafting</li>
+                        <li>Dimensioning and Annotations</li>
+                        <li>Working with Blocks and Layouts</li>
+                        <li>3D Modeling (in some advanced courses)</li>
+                    </ul>
+                </div>
+                <!-- Course Card: Graphic Designing -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">4. Graphic Designing</h3>
+                    <p class="text-sm text-gray-500 mb-4">For creative individuals interested in visual communication.</p>
+                    <p class="text-gray-700 mb-4">This course teaches the principles and software used to create designs for print and digital media.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Fundamentals of Design</li>
+                        <li>Raster Graphics (Adobe Photoshop)</li>
+                        <li>Vector Graphics (Adobe Illustrator)</li>
+                        <li>Layout and Publishing (Adobe InDesign)</li>
+                        <li>Branding and Identity</li>
+                        <li>Portfolio Development</li>
+                    </ul>
+                </div>
+                <!-- Course Card: Digital Marketing -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">5. Digital Marketing</h3>
+                    <p class="text-sm text-gray-500 mb-4">Strategies for promoting brands online.</p>
+                    <p class="text-gray-700 mb-4">This course teaches the strategies and techniques for promoting products, services, or brands online. It is a highly practical and in-demand skill set.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Search Engine Optimization (SEO)</li>
+                        <li>Social Media Marketing (SMM)</li>
+                        <li>Content Marketing</li>
+                        <li>Email Marketing</li>
+                        <li>Web Analytics</li>
+                    </ul>
+                </div>
+                <!-- Course Card: Freelancing -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">6. Freelancing</h3>
+                    <p class="text-sm text-gray-500 mb-4">For individuals who want to work independently.</p>
+                    <p class="text-gray-700 mb-4">This course is designed for people who want to work independently and build a business around their skills. It goes beyond the technical skills to focus on the business side of freelancing.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Finding a Niche</li>
+                        <li>Setting Up a Profile (Upwork, Fiverr)</li>
+                        <li>Client Communication</li>
+                        <li>Pricing and Contracts</li>
+                        <li>Project Management</li>
+                        <li>Portfolio Creation</li>
+                        <li>Marketing Yourself</li>
+                    </ul>
+                </div>
+                <!-- Course Card: Spoken English -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">7. Spoken English</h3>
+                    <p class="text-sm text-gray-500 mb-4">Improve your ability to communicate effectively in English.</p>
+                    <p class="text-gray-700 mb-4">This course focuses on improving a person's ability to communicate effectively in English. It is less about formal grammar rules and more about practical conversation.</p>
+                    <h4 class="font-semibold text-gray-900">Core Modules:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Pronunciation and Phonetics</li>
+                        <li>Everyday Vocabulary</li>
+                        <li>Grammar in Use</li>
+                        <li>Conversational Practice</li>
+                        <li>Fluency and Confidence Building</li>
+                        <li>Listening Skills</li>
+                    </ul>
+                </div>
+                <!-- Course Card: Tuition -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">8. Tuition (Class 6th to 10th)</h3>
+                    <p class="text-sm text-gray-500 mb-4">Tutoring services for academic excellence.</p>
+                    <p class="text-gray-700 mb-4">This is not a single course but rather a tutoring service for students in middle school and early high school. The subjects covered depend on the student's needs and may include:</p>
+                    <h4 class="font-semibold text-gray-900">Subjects:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Mathematics</li>
+                        <li>Science (Physics, Chemistry, Biology)</li>
+                        <li>English (Grammar, Literature)</li>
+                        <li>Social Studies (History, Geography, Civics)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fee Structure Section -->
+        <section id="fee-structure" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Fee Structure</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full table-auto course-table text-sm sm:text-base">
+                    <thead>
+                        <tr class="bg-indigo-600 text-white rounded-lg">
+                            <th class="p-4 rounded-tl-lg">Course Name</th>
+                            <th class="p-4">Duration</th>
+                            <th class="p-4">Admission Fee (Non-Refundable)</th>
+                            <th class="p-4">Monthly Fee</th>
+                            <th class="p-4 rounded-tr-lg">Total Course Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>DIT</td>
+                            <td>12 Months</td>
+                            <td>PKR 3960</td>
+                            <td>PKR 1600</td>
+                            <td>PKR 25000</td>
+                        </tr>
+                        <tr>
+                            <td>CIT</td>
+                            <td>6 Months</td>
+                            <td>PKR 3560</td>
+                            <td>PKR 1400</td>
+                            <td>PKR 12000</td>
+                        </tr>
+                        <tr>
+                            <td>AUTOCAD</td>
+                            <td>6 Months</td>
+                            <td>PKR 3560</td>
+                            <td>PKR 1400</td>
+                            <td>PKR 14000</td>
+                        </tr>
+                        <tr>
+                            <td>GRAPHIC DESIGNING</td>
+                            <td>6 Months</td>
+                            <td>PKR 3560</td>
+                            <td>PKR 1400</td>
+                            <td>PKR 12000</td>
+                        </tr>
+                        <tr>
+                            <td>DIGITAL MARKETING</td>
+                            <td>6 Months</td>
+                            <td>PKR 4000</td>
+                            <td>PKR 1500</td>
+                            <td>PKR 15000</td>
+                        </tr>
+                        <tr>
+                            <td>FREELANCING</td>
+                            <td>6 Months</td>
+                            <td>PKR 4000</td>
+                            <td>PKR 1500</td>
+                            <td>PKR 15000</td>
+                        </tr>
+                        <tr>
+                            <td>SPOKEN ENGLISH</td>
+                            <td>6 Months</td>
+                            <td>PKR 5000</td>
+                            <td>PKR 1500</td>
+                            <td>PKR 12000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Tuition Fee Information -->
+            <div class="mt-8 bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-2">Academic Tuition (Classes 6th to 10th)</h3>
+                <p><strong>Admission Fee (One-time, Non-refundable):</strong> PKR 2000</p>
+                <p><strong>Monthly Fee:</strong> PKR 1500</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Contact Us</h2>
+            <div class="flex flex-col md:flex-row justify-around items-center space-y-6 md:space-y-0 md:space-x-6">
+                <!-- Phone Number -->
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-phone text-indigo-600 text-2xl"></i>
+                    <a href="tel:+923475095243 whatsapp:- 03327686846" class="text-lg text-gray-700 hover:underline">+92 03475095243 And Whatsapp 03327686846 </a>
+                </div>
+                <!-- Email Address -->
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-envelope text-indigo-600 text-2xl"></i>
+                    <a href="mailto:info@mcvi.edu.pk" class="text-lg text-gray-700 hover:underline">info@mcvi.edu.pk</a>
+                </div>
+                <!-- Address -->
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-location-dot text-indigo-600 text-2xl"></i>
+                    <span class="text-lg text-gray-700">Topsin, Swat</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Admission Form Section -->
+        <section id="admission-form" class="bg-white p-6 sm:p-10 rounded-xl shadow-md my-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-500 pb-2">Admission Form</h2>
+            <div class="max-w-xl mx-auto">
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                    </div>
+                    <div>
+                        <label for="course" class="block text-sm font-medium text-gray-700">Course of Interest</label>
+                        <select id="course" name="course" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            <option value="">Select a course</option>
+                            <option value="DIT">DIT</option>
+                            <option value="CIT">CIT</option>
+                            <option value="AUTOCAD">AUTOCAD</option>
+                            <option value="Graphic Designing">Graphic Designing</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="Freelancing">Freelancing</option>
+                            <option value="Spoken English">Spoken English</option>
+                            <option value="Tuition">Tuition</option>
+                        </select>
+                    </div>
+                    <div class="flex justify-center">
+                        <button type="submit" class="inline-flex justify-center rounded-md border border-transparent bg-indigo-600 py-2 px-4 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                            Submit Application
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8 mt-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Madina Computer and Vocational Institute. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDKs -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInWithCustomToken, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, setDoc, onSnapshot, collection, query, where, getDocs } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // --- Firebase Configuration and Initialization ---
+        const dashboardContent = document.getElementById('dashboard-content');
+
+        async function initApp() {
+            // Get the app ID and Firebase config from the environment.
+            const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+            const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+            const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+            if (!firebaseConfig) {
+                // If firebaseConfig is not available, display a message to the user.
+                dashboardContent.innerHTML = `
+                    <div class="bg-red-50 p-6 rounded-lg shadow-inner border border-red-200">
+                        <h3 class="text-xl font-semibold text-red-700 mb-2">Dashboard Unavailable</h3>
+                        <p class="text-sm text-red-600">
+                            The Student Dashboard feature requires a live database connection (Firebase). This functionality is not available when viewing the file locally.
+                        </p>
+                    </div>
+                `;
+                console.error("Firebase config is missing. Dashboard functionality is disabled.");
+                return;
+            }
+
+            try {
+                // Initialize Firebase
+                const app = initializeApp(firebaseConfig);
+                const auth = getAuth(app);
+                const db = getFirestore(app);
+
+                // --- Helper Function to render dashboard content ---
+                function renderDashboard(student) {
+                    dashboardContent.innerHTML = `
+                        <div class="bg-indigo-50 p-6 sm:p-10 rounded-lg shadow-inner border border-indigo-200">
+                            <h3 class="text-2xl sm:text-3xl font-semibold text-indigo-800 mb-4">Welcome, ${student.name}!</h3>
+                            <p class="text-base sm:text-lg text-indigo-700">Your Student ID is: <span class="font-mono text-indigo-900">${student.id}</span></p>
+                            <p class="text-base sm:text-lg text-indigo-700">Your Course: <span class="font-semibold text-indigo-900">${student.course}</span></p>
+                            <p class="text-base sm:text-lg text-indigo-700">Admission Date: <span class="font-semibold text-indigo-900">${new Date(student.admissionDate).toLocaleDateString()}</span></p>
+                            <p class="text-base sm:text-lg text-indigo-700">Status: <span class="font-semibold text-green-700">${student.status}</span></p>
+                        </div>
+                    `;
+                }
+
+                // --- Helper function to render an error or info message ---
+                function renderInfoMessage(message) {
+                    dashboardContent.innerHTML = `
+                        <div class="bg-gray-100 p-6 rounded-lg shadow-inner border border-gray-200">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Notice</h3>
+                            <p class="text-sm text-gray-600">${message}</p>
+                        </div>
+                    `;
+                }
+
+                // --- Authentication and Data Loading ---
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                    console.log("Signed in with custom token.");
+                } else {
+                    await signInAnonymously(auth);
+                    console.log("Signed in anonymously.");
+                }
+
+                onAuthStateChanged(auth, async (user) => {
+                    if (user) {
+                        const userId = user.uid;
+                        const userDocRef = doc(db, "artifacts", appId, "users", userId, "student-data", userId);
+
+                        onSnapshot(userDocRef, (docSnap) => {
+                            if (docSnap.exists()) {
+                                const studentData = docSnap.data();
+                                renderDashboard({
+                                    id: userId,
+                                    name: studentData.name,
+                                    course: studentData.course,
+                                    admissionDate: studentData.admissionDate,
+                                    status: studentData.status
+                                });
+                            } else {
+                                // If no student data exists, create a placeholder document
+                                console.log("No student data found for this user. Creating a placeholder.");
+                                const newStudentData = {
+                                    name: "Guest Student",
+                                    course: "Unknown",
+                                    admissionDate: new Date().toISOString(),
+                                    status: "Registered"
+                                };
+                                setDoc(userDocRef, newStudentData, { merge: true })
+                                    .then(() => {
+                                        console.log("Placeholder student data created successfully.");
+                                        renderInfoMessage("No personal student data found. A placeholder has been created for your User ID. If you are an enrolled student, please contact the institute to link your account.");
+                                    })
+                                    .catch((error) => {
+                                        console.error("Error creating placeholder student data:", error);
+                                        renderInfoMessage("There was an error loading your student data. Please try again later.");
+                                    });
+                            }
+                        }, (error) => {
+                            console.error("Error fetching student data:", error);
+                            renderInfoMessage("There was an error fetching your student data. Please try again later.");
+                        });
+
+                    } else {
+                        renderInfoMessage("Please wait while we set up your session. If this message persists, refresh the page.");
+                    }
+                });
+
+            } catch (e) {
+                console.error("Firebase initialization failed:", e);
+                dashboardContent.innerHTML = `
+                    <div class="bg-red-50 p-6 rounded-lg shadow-inner border border-red-200">
+                        <h3 class="text-xl font-semibold text-red-700 mb-2">Connection Error</h3>
+                        <p class="text-sm text-red-600">
+                            There was an error connecting to the database. Please check your network connection or try again later.
+                        </p>
+                    </div>
+                `;
+            }
+        }
+
+        // Start the application
+        window.onload = initApp;
+
+    </script>
+</body>
+</html>
